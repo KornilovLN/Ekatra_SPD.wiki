@@ -10,6 +10,7 @@
 4. [ПО хранения мета-информации и видео кадров системы](store_metainfo_kadr_sys)
 5. [ПО сбора и обработки данных](Data_collection_and_processing_software)
 6. [ПО хранения данных](store_data_software )
-7. 
+7. [ПО отображения данных](data_display_software)
+
 
 - [Назад к оглавлению](Home)
