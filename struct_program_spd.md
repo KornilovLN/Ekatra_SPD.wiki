@@ -8,7 +8,7 @@
 2. [Компоненты ПО](components_prg)
 3. [Докер контейнеры](docker_containers)
 4. [ПО хранения мета-информации и видео кадров системы](store_metainfo_kadr_sys)
-
+5. [ПО сбора и обработки данных](Data_collection_and_processing_software)
 
 
 
