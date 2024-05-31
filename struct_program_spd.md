@@ -7,6 +7,7 @@
 1. [Структура и функции ПО СПД](struct_and_function_prg_spd)
 2. [Компоненты ПО](components_prg)
 3. [Докер контейнеры](docker_containers)
+4. [ПО хранения мета-информации и видео кадров системы](store_metainfo_kadr_sys)
 
 
 
