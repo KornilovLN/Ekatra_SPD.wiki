@@ -11,6 +11,7 @@
 5. [ПО сбора и обработки данных](Data_collection_and_processing_software)
 6. [ПО хранения данных](store_data_software )
 7. [ПО отображения данных](data_display_software)
+8. [Функционирование ПО СПД (режим исполнения)](SPD software operation (execution mode))
 
 
 - [Назад к оглавлению](Home)
