@@ -38,20 +38,20 @@
 <br>При загрузке порт iLO получит IP-адрес, по которому будет доступен веб-интерфейс.
 <br>Через веб-интерфейс будет производиться вся дальнейшая настройка аппаратной части сервера.
 
-- [Структура дистрибутива](server_components/struct_distributive)
-- [Конфигурирование RAID-массива](server_components/RAID_array_configuration)
-- [Установка сервисного программного обеспечения](server_components/setup_service_software) 
-- [Установка Firmware bnx2](server_components/setup_firmware_bnx2)
-- [Редактирование hostname](server_components/hostname_edition)
-- [Редактирование hosts](server_components/hosts_edition)
-- [Редактирование interfaces](server_components/interfaces_edition)
-- [Редактирование системных репозиториев](server_components/system_repositories_edition)
-- [Установка и настройка ntpd](server_components/setup_tuning_ntpd)
-- [Установка и настройка SSHd](server_components/setup_tuning_SSHd)
-- [Установка и настройка Midnight Commander](server_components/setup_tuning_midnight_commander)
-- [Установка sudo](server_components/setup_sudo)
-- [Настройка сетевых адресов дискового хранилища](server_components/net_addresses_tuning_disk_storage)
-- [Установка и настройка open-iSCSI](server_components/setup_tuning_open_iSCSI)
+1. [Структура дистрибутива](server_components/struct_distributive)
+2. [Конфигурирование RAID-массива](server_components/RAID_array_configuration)
+3. [Установка сервисного программного обеспечения](server_components/setup_service_software) 
+4. [Установка Firmware bnx2](server_components/setup_firmware_bnx2)
+5. [Редактирование hostname](server_components/hostname_edition)
+6. [Редактирование hosts](server_components/hosts_edition)
+7. [Редактирование interfaces](server_components/interfaces_edition)
+8. [Редактирование системных репозиториев](server_components/system_repositories_edition)
+9. [Установка и настройка ntpd](server_components/setup_tuning_ntpd)
+10. [Установка и настройка SSHd](server_components/setup_tuning_SSHd)
+11. [Установка и настройка Midnight Commander](server_components/setup_tuning_midnight_commander)
+12. [Установка sudo](server_components/setup_sudo)
+13. [Настройка сетевых адресов дискового хранилища](server_components/net_addresses_tuning_disk_storage)
+14. [Установка и настройка open-iSCSI](server_components/setup_tuning_open_iSCSI)
  
 
 
