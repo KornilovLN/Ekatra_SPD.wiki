@@ -51,7 +51,8 @@
 - [Установка и настройка Midnight Commander](setup_tuning_midnight_commander)
 - [Установка sudo](setup_sudo)
 - [Настройка сетевых адресов дискового хранилища](net_addresses_tuning_disk_storage)
-
+- [Установка и настройка open-iSCSI](setup_tuning_open_iSCSI)
+- 
 
 - [Назад к Введению](introduction)
 - [Назад к оглавлению](Home)
