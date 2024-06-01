@@ -15,7 +15,7 @@
 Изначально обладает базовой функциональностью, оторая может быть расширена при покупке лицензии iLO Advanced Pack.
 <br>Управление осуществляется через Ethernet порт форм-фактора RJ-45.
 
-Функционадьность iLO:
+Функциональность iLO:
 * получение статуса сервера,
 * управление учетными записями,
 * кнопка питания,*
@@ -43,7 +43,14 @@
 - [Установка сервисного программного обеспечения](setup_service_software) 
 - [Установка Firmware bnx2](setup_firmware_bnx2)
 - [Редактирование hostname](hostname_edition)
-- 
+- [Редактирование hosts](hosts_edition)
+- [Редактирование interfaces](interfaces_edition)
+- [Редактирование системных репозиториев](system_repositories_edition)
+- [Установка и настройка ntpd](setup_tuning_ntpd)
+- [Установка и настройка SSHd](setup_tuning_SSHd)
+- [Установка и настройка Midnight Commander](setup_tuning_midnight_commander)
+- [Установка sudo](setup_sudo)
+- [Настройка сетевых адресов дискового хранилища](net_addresses_tuning_disk_storage)
 
 
 - [Назад к Введению](introduction)
