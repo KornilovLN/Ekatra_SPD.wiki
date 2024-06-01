@@ -50,8 +50,18 @@ localhost
 10.101.64.6     srv-dcc-02 cc02
 10.101.64.8     srv-dcc-03 cc03
 #--------------------------------------------------------------------
+# The following lines are desirable for IPv6 capable hosts
+1 localhost ip6-localhost ip6-loopback
+ff02:1 ip6-allnodes
+ff02::2 ip6-allrouters
+#--------------------------------------------------------------------
+10.101.64.6     sdn.dc.cns.atom registry.dc.cns.atom redmine.dc.cns.atom
+127.0.0.1       registry.znpp.cns.atom
 ```
 
+Сохранить файл с изменениями.
+<br>Файл hosts используется для локальной установки соответствия между IP адресом и доменом.
+<br>Расположенная в нём информация имеет наивысший приоритет.
 
 
 
