@@ -18,7 +18,7 @@
 Функциональность iLO:
 * получение статуса сервера,
 * управление учетными записями,
-* кнопка питания,*
+* кнопка питания,
 * консоли.
 
 При загрузке сервера (на примере сервера Proliant DL360 G5), после инициализации процессоров и памяти,
@@ -30,7 +30,7 @@
 * добавить пользователей для доступа к iLO,
 * получить текущий статус.
 
-Других действийна данном этапе выполнять не требуется.
+Других действий на данном этапе выполнять не требуется.
 
 <br>После выхода будут продолжены все остальные процедуры загрузки, в частности – инициализация RAID и загрузчика.
 <br>Необходимо подключить Ethernet-порт iLO к устройству управления (например, к
@@ -38,21 +38,21 @@
 <br>При загрузке порт iLO получит IP-адрес, по которому будет доступен веб-интерфейс.
 <br>Через веб-интерфейс будет производиться вся дальнейшая настройка аппаратной части сервера.
 
-- [Структура дистрибутива](struct_distributive)
-- [Конфигурирование RAID-массива](RAID_array_configuration)
-- [Установка сервисного программного обеспечения](setup_service_software) 
-- [Установка Firmware bnx2](setup_firmware_bnx2)
-- [Редактирование hostname](hostname_edition)
-- [Редактирование hosts](hosts_edition)
-- [Редактирование interfaces](interfaces_edition)
-- [Редактирование системных репозиториев](system_repositories_edition)
-- [Установка и настройка ntpd](setup_tuning_ntpd)
-- [Установка и настройка SSHd](setup_tuning_SSHd)
-- [Установка и настройка Midnight Commander](setup_tuning_midnight_commander)
-- [Установка sudo](setup_sudo)
-- [Настройка сетевых адресов дискового хранилища](net_addresses_tuning_disk_storage)
-- [Установка и настройка open-iSCSI](setup_tuning_open_iSCSI)
-- 
+- [Структура дистрибутива](server_components/struct_distributive)
+- [Конфигурирование RAID-массива](server_components/RAID_array_configuration)
+- [Установка сервисного программного обеспечения](server_components/setup_service_software) 
+- [Установка Firmware bnx2](server_components/setup_firmware_bnx2)
+- [Редактирование hostname](server_components/hostname_edition)
+- [Редактирование hosts](server_components/hosts_edition)
+- [Редактирование interfaces](server_components/interfaces_edition)
+- [Редактирование системных репозиториев](server_components/system_repositories_edition)
+- [Установка и настройка ntpd](server_components/setup_tuning_ntpd)
+- [Установка и настройка SSHd](server_components/setup_tuning_SSHd)
+- [Установка и настройка Midnight Commander](server_components/setup_tuning_midnight_commander)
+- [Установка sudo](server_components/setup_sudo)
+- [Настройка сетевых адресов дискового хранилища](server_components/net_addresses_tuning_disk_storage)
+- [Установка и настройка open-iSCSI](server_components/setup_tuning_open_iSCSI)
+ 
 
 - [Назад к Введению](introduction)
 - [Назад к оглавлению](Home)
