@@ -50,6 +50,23 @@ iSCSI (Internet Small Computer System Interface, малый компьютерн
 <br> 10.0.0.76:3260,7 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
 <br> 10.0.0.80:3260,8 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
 
+Далее необходимо выполнить соединение с iSCSI сервером.
+<br>В строке терминала ввести следующее:
+```
+>iscsiadm -m node -l -T iqn.1986-03.com.hp:storage.p2000g3.1251193bd
+```
+Ответ от целевого объекта имеет вид:
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal:10.0.0.80,3260] (multiple)
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.73,3260] (multiple)
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.77,3260] (multiple)
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.75,3260] (multiple)
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.78,3260] (multiple)
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.79,3260] (multiple)
+<br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.76,3260] (multiple)
+
+
+
+
 
 
 
