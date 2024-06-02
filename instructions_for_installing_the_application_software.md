@@ -23,6 +23,18 @@ bash <(curl -s http://sdn.dc.cns.atom/install/sites/znpp/net-install.sh) setup
 ![Рисунок 4.1 – Запрос «Enter path to history database»](img_setup_software/img4_1.png)
 <br>Рисунок 4.1 – Запрос «Enter path to history database»
 
+По окончанию выполнения скриптов установки прикладного ПО (останов выводана экран) необходимо удостовериться в правильности завершения установки.
+<br>Удостовериться в отсутствии ошибок в конце вывода экрана установки (failed=0).
+
+Шаг 3 Выполнить команду:
+```
+docker logs -f netra
+```
+<br>и ожидать завершения вывода на экран, последней строкой должно быть сообщение «starting done»:
+![Рисунок 4.2 – Сообщение «starting done»](img_setup_software/img4_2.png)
+<br>Рисунок 4.2 – Сообщение «starting done»
+
+
 
 * Установка ключей центров сертификации
 * Обновление прикладного ПО
