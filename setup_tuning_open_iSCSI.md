@@ -56,6 +56,7 @@ iSCSI (Internet Small Computer System Interface, малый компьютерн
 >iscsiadm -m node -l -T iqn.1986-03.com.hp:storage.p2000g3.1251193bd
 ```
 Ответ от целевого объекта имеет вид:
+
 <br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal:10.0.0.80,3260] (multiple)
 <br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.73,3260] (multiple)
 <br>Logging in to [iface: default, target: iqn.1986-03.com.hp:storage.p2000g3.1251193bd1, portal: 10.0.0.77,3260] (multiple)
@@ -111,7 +112,40 @@ iSCSI (Internet Small Computer System Interface, малый компьютерн
 <br>[16082.976287] sd 3:0:0:12: [sdd] Attached SCSI disk
 <br>[16082.979070] sd 3:0:0:13: [sde] Attached SCSI disk
 
+В приведенном выводе sdb, sdc, sdd, sde – это iSCSI-диски в дисковом массиве.
+<br>Следующий шаг – создание разделов на присоединенных дисках.
 
+В строке терминала ввести следующее:
+```
+>fdisk /dev/sdb
+>fdisk /dev/sdc
+>fdisk /dev/sdd
+>fdisk /dev/sde
+```
+
+В каждом из них необходимо создать новый раздел, выделить под него все пространство диска, записать таблицу разделов на диск.
+<br>Для выполнения форматирования файловых систем на полученных дисках необходимо выполнить команды:
+```
+>mkfs.ext4 /dev/sdb1
+>mkfs.ext4 /dev/sdc1
+>mkfs.ext4 /dev/sdd1
+>mkfs.ext4 /dev/sde1
+```
+Необходимо подготовить директории для монтирования файловых систем насервере.
+<br>В строке терминала ввести следующее:
+```
+>mkdir /mnt/st2-vol1
+>mkdir /mnt/st2-vol2
+>mkdir /mnt/st2-vol3
+>mkdir /mnt/st2-vol4
+```
+Для монтирования полученных файловых систем к серверу необходимо выполнить команды:
+```
+>mount -t ext4 /dev/sdb1 -o rw,async,_netdev /mnt/st2-vol1
+>mount -t ext4 /dev/sdb1 -o rw,async,_netdev /mnt/st2-vol2
+>mount -t ext4 /dev/sdb1 -o rw,async,_netdev /mnt/st2-vol3
+>mount -t ext4 /dev/sdb1 -o rw,async,_netdev /mnt/st2-vol4
+```
 
 - [Инструкция по установке](instruction_setup)
 - [Назад к оглавлению](Home)
