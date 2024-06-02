@@ -39,9 +39,13 @@ iSCSI (Internet Small Computer System Interface, малый компьютерн
 ```
 >sudo iscsiadm –m discovery –t st –p 10.0.0.74
 ```
-
 Ответ от целевого объекта имеет вид:
-<br>>10.0.0.73:3260,1 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
+```
+>10.0.0.73:3260,1 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
+```
+
+
+
 
 - [Инструкция по установке](instruction_setup)
 - [Назад к оглавлению](Home)
