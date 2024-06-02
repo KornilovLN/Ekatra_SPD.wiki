@@ -20,7 +20,7 @@ bash <(curl -s http://sdn.dc.cns.atom/install/sites/znpp/net-install.sh) setup
 ```
 
 При возникновении запроса «Enter path to history database» во время установки необходимо ввести путь, по которому будет храниться база исторических данных:
-![Рисунок 4.1 – Запрос «Enter path to history database»](img_setup_software/img4_1.png)
+<br>![Рисунок 4.1 – Запрос «Enter path to history database»](img_setup_software/img4_1.png)
 <br>Рисунок 4.1 – Запрос «Enter path to history database»
 
 По окончанию выполнения скриптов установки прикладного ПО (останов выводана экран) необходимо удостовериться в правильности завершения установки.
@@ -31,7 +31,7 @@ bash <(curl -s http://sdn.dc.cns.atom/install/sites/znpp/net-install.sh) setup
 docker logs -f netra
 ```
 <br>и ожидать завершения вывода на экран, последней строкой должно быть сообщение «starting done»:
-![Рисунок 4.2 – Сообщение «starting done»](img_setup_software/img4_2.png)
+<br>![Рисунок 4.2 – Сообщение «starting done»](img_setup_software/img4_2.png)
 <br>Рисунок 4.2 – Сообщение «starting done»
 
 Шаг 4 Выполнить команду:
@@ -79,19 +79,19 @@ sudo update-ca-certificates
 
 Для загрузки обновления прикладного ПО необходимо обеспечить доступ к ресурсам корпоративной сети sdn.dc.cns.atom и registry.dc.cns.atom.
 <br>Для проверки наличия обновлений необходимо перейти на экран About нажав на соответствующую кнопку в нижнем меню Brama:
-![Рисунок 4.3 – Кнопка перехода на экран About](img_setup_software/img4_3.png)
+<br>![Рисунок 4.3 – Кнопка перехода на экран About](img_setup_software/img4_3.png)
 <br>Рисунок 4.3 – Кнопка перехода на экран About
 
 Или выбрав пункт About в меню пользователя:
-![Рисунок 4.4 – Пункт меню About](img_setup_software/img4_4.png)
+<br>![Рисунок 4.4 – Пункт меню About](img_setup_software/img4_4.png)
 <br>Рисунок 4.4 – Пункт меню About
 
 На экране About отображается текущая версия прикладного ПО и полный список изменений:
-![Рисунок 4.5 – Экран About](img_setup_software/img4_51.png)
+<br>![Рисунок 4.5 – Экран About](img_setup_software/img4_51.png)
 
 При нажатии на пункт меню Check Update происходит проверка наличия новой версии прикладного ПО.
 <br>При наличии новой версии на экране будет отображено сообщение «New version is available» и список изменений в обновлении.
 <br>Также появится кнопка Upgrade (доступна только для пользователей с ролью supervisor):
-![Рисунок 4.6 – Экран About при наличии новой версии ПО](img_setup_software/img4_6.png)
+<br>![Рисунок 4.6 – Экран About при наличии новой версии ПО](img_setup_software/img4_6.png)
 <br>Рисунок 4.6 – Экран About при наличии новой версии ПО
 
