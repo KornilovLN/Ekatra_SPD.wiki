@@ -55,5 +55,24 @@ docker logs -f netra
 ```
 docker images | grep " registry.znpp.cns.atom/znpp/traefik " | awk '{printf "%s:%s\n", $1, $2}'| while read -r line; do docker rmi -f $line ;done;
 ```
+Далее необходимо выполнить установку, выполнив команду:
+```
+sudo ./net-install.sh setup
+```
+Или выполнить обновление, если система уже установлена, выполнив команду:
+```
+sudo ./net-install.sh upgrade
+```
+Примечание:
+<br>Команды для распаковки pkcs12 при помощи openssl:
+```
+openssl pkcs12 -in cert.pfx -nocerts -nodes -passin pass:<пароль> | openssl pkey -out <доменное имя>.key
+openssl pkcs12 -in cert.pfx -clcerts -nokeys -nodes -passin pass:<пароль> | openssl x509 -out <доменное имя>.crt
+```
+Команды для установки корневого сертификата в Debian:
+```
+sudo cp ZNPP-Root-CA.crt /usr/local/share/ca-certificates/
+sudo update-ca-certificates
+```
 
 * Обновление прикладного ПО
