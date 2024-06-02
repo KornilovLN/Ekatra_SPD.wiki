@@ -20,7 +20,7 @@ bash <(curl -s http://sdn.dc.cns.atom/install/sites/znpp/net-install.sh) setup
 ```
 
 При возникновении запроса «Enter path to history database» во время установки необходимо ввести путь, по которому будет храниться база исторических данных:
-
+<br>![Рисунок 4.1 – Запрос «Enter path to history database»](img_setup_software/img4_1.png)
 
 * Установка ключей центров сертификации
 * Обновление прикладного ПО
