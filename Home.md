@@ -8,7 +8,7 @@
 3. [Инструкция по установке](instruction_setup)
 4. [Инструкция по установке прикладного ПО](instructions_for_installing_the_application_software)
 5. [Настройка программного обеспечения](tuning_software)
-6. [checking_program_and_reporting_to_the_system_programmer](Проверка программы и сообщения системному программисту)
+6. [checking_program_and_reporting](Проверка программы и сообщения системному программисту)
 7. [Руководство пользователя](user_manual)
 8. [Часто задаваемые вопросы (FAQ)](FAQ)
 
