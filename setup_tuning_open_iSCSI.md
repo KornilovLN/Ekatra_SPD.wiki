@@ -1,4 +1,4 @@
-## Установка и настройка open-iSCSI
+__## Установка и настройка open-iSCSI
 
 - [Инструкция по установке](instruction_setup)
 - [Назад к оглавлению](Home)
@@ -40,7 +40,7 @@ iSCSI (Internet Small Computer System Interface, малый компьютерн
 >sudo iscsiadm –m discovery –t st –p 10.0.0.74
 ```
 Ответ от целевого объекта имеет вид:
-
+_
 >10.0.0.73:3260,1 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
 >10.0.0.77:3260,2 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
 >10.0.0.74:3260,3 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
@@ -49,7 +49,7 @@ iSCSI (Internet Small Computer System Interface, малый компьютерн
 >10.0.0.79:3260,6 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
 >10.0.0.76:3260,7 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
 >10.0.0.80:3260,8 iqn.1986-03.com.hp:storage.p2000g3.1251193bd1
-
+_
 
 
 
