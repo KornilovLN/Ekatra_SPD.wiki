@@ -2,12 +2,9 @@
 
 - [Назад к оглавлению](Home)
 
-> - [1PP_041_12_32_Rev3_RU_V17.pdf](materials/1PP_041_12_32_Rev3_RU_V17.pdf)
-- [1PP_041_12_32_Rev3_RU_V17.pdf](../materials/1PP_041_12_32_Rev3_RU_V17.pdf){:target="_blank"}
-- <a href="https://raw.githubusercontent.com/KornilovLN/Ekatra_SPD/master/materials/IPP_041_12_32_Rev3_RU_V17.pdf" target="_blank">1PP_041_12_32_Rev3_RU_V17.pdf</a>
+## _**Все исходные документы находятся в папках по указанным путям:**_
 
-
-> - [IVL-EKATRA.pdf](materials/IVL-EKATRA.pdf)
-
+- 1PP_041_12_32_Rev3_RU_V17.pdf  -> https://github.com/KornilovLN/Ekatra_SPD/tree/main/materials
+- IVL-EKATRA.pdf -> https://github.com/KornilovLN/Ekatra_SPD/tree/main/materials
 
 - [Назад к оглавлению](Home)
