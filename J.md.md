@@ -231,6 +231,16 @@
 > <br>>tail –f current
 * Шаг 6 На экран консоли будет выводиться отчет о текущем состоянии процедуры
 передачи параметров метеостанции в таком виде: 
+<br>2016-12-07_12:12:27.03385 INFO:OpenTSDB:send 100b
+<br>2016-12-07_12:14:01.95588 INFO:OpenTSDB:send 155b
+<br>2016-12-07_12:14:12.03361 INFO:OpenTSDB:send 155b
+<br>2016-12-07_12:14:57.03016 INFO:OpenTSDB:send 56b
+<br>2016-12-07_12:16:01.96433 INFO:OpenTSDB:send 107b
+<br>2016-12-07_12:16:12.02993 INFO:OpenTSDB:send 107b
+<br>2016-12-07_12:18:01.97344 INFO:OpenTSDB:send 257b
+<br>2016-12-07_12:18:12.03006 INFO:OpenTSDB:send 100b
+<br>2016-12-07_12:18:16.96838 INFO:OpenTSDB:send 104b
+<br>2016-12-07_12:18:27.03041 INFO:OpenTSDB:send 53b
 
 
 - [Приложения](attachments)
