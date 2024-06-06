@@ -39,10 +39,9 @@
 <br>64 bytes from ХХХ.ХХ.ХХ.ХХ: icmp_seq=2 ttl=52 tim1e=55 ms
 <br>64 bytes from ХХХ.ХХ.ХХ.ХХ: icmp_seq=3 ttl=52 time=55 ms
 <br>64 bytes from ХХХ.ХХ.ХХ.ХХ: icmp_seq=4 ttl=52 time=55 ms
-<br>
 <br>--- ХХХ.ХХ.ХХ.ХХ ping statistics ---
 <br>packets transmitted, 4 received, 0% packet loss, time 220ms
-
+<br>
 * Шаг 17 Наличие сообщения «0% packet loss» (0% пакетов утрачено) означает, что связь с сервером СПД установлена и испытание успешно выполнено
 * Шаг 18 Запустить на АРМ программу Google Chrome, набрав в поле адреса http://<доменное_имя_сервера>.
 * Шаг 19 При помощи интерфейса программы проконтролировать структуру и видвидеокадров.
