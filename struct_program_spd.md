@@ -15,5 +15,7 @@
 9. [Прикладные программы](application_programs)
 10. [Администрирование и сопровождение ПО СПД](SPD_software_administration_and_support)
 
+11. [Особенности реализации ПО СПД на отдельных площадках](specifics_SPD_software)
+
 
 - [Назад к оглавлению](Home)
