@@ -109,3 +109,5 @@ bash <(curl -s http://<source_sdn_domain>/install/sites/<source_domain>/net-inst
 
 После выполнения процедуры инсталляции или обновления прикладного ПО, необходимо загрузить ключи по умолчанию в st2 нажав на кнопку Load defaults на экране Keys в меню Workflow и выполнить задачу Upload common metadata в проекте Ekatra.
 
+- [Назад к Введению](introduction)
+- [Назад к оглавлению](Home)
