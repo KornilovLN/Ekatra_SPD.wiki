@@ -14,8 +14,8 @@
 8. [Функционирование ПО СПД (режим исполнения)](SPD_software_operation_execution_mode))
 9. [Прикладные программы](application_programs)
 10. [Администрирование и сопровождение ПО СПД](SPD_software_administration_and_support)
-
+<br>
 11. [Особенности реализации ПО СПД на отдельных площадках](specifics_SPD_software)
 
-
+<br>
 - [Назад к оглавлению](Home)
